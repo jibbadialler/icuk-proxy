@@ -1,4 +1,4 @@
-onst express = require("express");
+const express = require("express");
 const app = express();
 app.use(express.raw({ type: "*/*", limit: "1mb" }));
 
